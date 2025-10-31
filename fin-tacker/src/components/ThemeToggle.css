@@ -1,0 +1,38 @@
+.theme-toggle {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.theme-toggle button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.theme-toggle button:hover {
+  background: #0056b3;
+}
+
+/* Dark theme styles apply when [data-theme="dark"] on <body> */
+[data-theme="dark"] {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+}
+
+[data-theme="dark"] .form,
+[data-theme="dark"] .list,
+[data-theme="dark"] .chart,
+[data-theme="dark"] .total-bar {
+  background-color: #2a2a2a;
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .form input,
+[data-theme="dark"] .item span {
+  color: #f0f0f0;
+}
